@@ -1,0 +1,26 @@
+import json
+
+class ABCBlockBoard:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {
+            "header": ("STRING", {"multiline": True, "default": "X:1\nT:\nM:4/4\nL:1/32\nQ:1/4=123\nK:Am"}),
+            "board_json": ("STRING", {"multiline": True, "default": "[]"}),
+        }}
+    RETURN_TYPES = ("STRING",)
+    FUNCTION = "build"
+    CATEGORY = "music"
+
+    def build(self, header, board_json):
+        blocks = json.loads(board_json)
+        out = [header.strip()]
+        for b in blocks:
+            out.append(f"% {b['section']}")
+            out.append("V: Vocal")
+            out.append(b["vocal"])
+            out.append("V: Ins")
+            out.append(b.get("ins", "Z4|"))
+        return ("\n".join(out),)
+
+NODE_CLASS_MAPPINGS = {"ABCBlockBoard": ABCBlockBoard}
+NODE_DISPLAY_NAME_MAPPINGS = {"ABCBlockBoard": "ABC Block Board"}
