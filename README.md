@@ -1,6 +1,6 @@
 # ABC Block Board
 
-A ComfyUI custom node for arranging songs written in [ABC notation]([https://abcnotation.com/](https://abcnotation.com/wiki/abc:standard:v2.1)). Feed it up to four ABC sources, and it chops each one into **blocks** (verse, chorus, bridge…) and puts them on a shelf in a **library**. You then drag blocks into a **song** timeline, edit them, tweak tempo and meter per block, and the node outputs one combined ABC string.
+A ComfyUI custom node for arranging songs written in [ABC notation](https://abcnotation.com/wiki/abc:standard:v2.1). Feed it up to four ABC sources, and it chops each one into **blocks** (verse, chorus, bridge…) and puts them on a shelf in a **library**. You then drag blocks into a **song** timeline, edit them, tweak tempo and meter per block, and the node outputs one combined ABC string.
 
 It is built for a two-voice setup (a vocal melody plus an instrument line), but it works with any ABC that follows the layout described below.
 
