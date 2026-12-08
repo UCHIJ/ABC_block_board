@@ -421,11 +421,11 @@
         "Node name for S&R": "LoadAudio"
       },
       "widgets_values": [
-        "360flip.mp4",
+        "",
         ""
       ],
       "widgets_values_named": {
-        "audio": "360flip.mp4",
+        "audio": "",
         "upload": ""
       }
     },
@@ -457,11 +457,11 @@
         "Node name for S&R": "LoadAudio"
       },
       "widgets_values": [
-        "360flip.mp4",
+        "",
         ""
       ],
       "widgets_values_named": {
-        "audio": "360flip.mp4",
+        "audio": "",
         "upload": ""
       }
     },
@@ -493,11 +493,11 @@
         "Node name for S&R": "LoadAudio"
       },
       "widgets_values": [
-        "360flip.mp4",
+        "",
         ""
       ],
       "widgets_values_named": {
-        "audio": "360flip.mp4",
+        "audio": "",
         "upload": ""
       }
     }
